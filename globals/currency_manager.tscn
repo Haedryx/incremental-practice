@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://d1hj6oxqotfnk"]
+
+[ext_resource type="Script" uid="uid://cprbj7e7knhrt" path="res://globals/currency_manager.gd" id="1_5l0fu"]
+
+[node name="CurrencyManager" type="Node" unique_id=96941023]
+script = ExtResource("1_5l0fu")

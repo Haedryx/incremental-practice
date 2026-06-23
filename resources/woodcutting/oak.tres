@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CurrencyData" format=3 uid="uid://ds1jrop0pdyvr"]
+
+[ext_resource type="Script" uid="uid://cxpx2lv7arnoq" path="res://globals/currency_data.gd" id="1_ufbun"]
+
+[resource]
+script = ExtResource("1_ufbun")
+name = "Oak"
+skill_type = 2
+item_index = 10
+metadata/_custom_type_script = "uid://cxpx2lv7arnoq"

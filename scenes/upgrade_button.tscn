@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://b70y4btyjy4d0"]
+
+[ext_resource type="Script" uid="uid://dshlq0pgrj8pu" path="res://scenes/upgrade_button.gd" id="1_vd32k"]
+
+[node name="UpgradeButton" type="Button" unique_id=482546311]
+custom_minimum_size = Vector2(160, 50)
+offset_right = 8.0
+offset_bottom = 8.0
+script = ExtResource("1_vd32k")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

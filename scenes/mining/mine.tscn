@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://dthdaijysli53"]
+
+[ext_resource type="PackedScene" uid="uid://cp1lq5sma5wd8" path="res://scenes/earn_button.tscn" id="2_gka0r"]
+[ext_resource type="PackedScene" uid="uid://b70y4btyjy4d0" path="res://scenes/upgrade_button.tscn" id="3_k6ax2"]
+
+[node name="Control" type="Control" unique_id=365952321]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="EarnBronze" parent="." unique_id=1030820129 instance=ExtResource("2_gka0r")]
+layout_mode = 0
+offset_left = 452.0
+offset_top = 292.0
+offset_right = 612.0
+offset_bottom = 342.0
+item_index = 10
+
+[node name="EarnSilver" parent="." unique_id=1627165531 instance=ExtResource("2_gka0r")]
+layout_mode = 0
+offset_left = 454.0
+offset_top = 356.0
+offset_right = 614.0
+offset_bottom = 406.0
+item_index = 20
+
+[node name="BronzeProduction" parent="." unique_id=482546311 instance=ExtResource("3_k6ax2")]
+layout_mode = 0
+offset_left = 663.0
+offset_top = 292.0
+offset_right = 823.0
+offset_bottom = 342.0
+upgrade_id = "bronze_production_buff"
+
+[node name="BronzeAutomation" parent="." unique_id=1801012322 instance=ExtResource("3_k6ax2")]
+layout_mode = 0
+offset_left = 663.0
+offset_top = 353.0
+offset_right = 823.0
+offset_bottom = 403.0
+upgrade_id = "bronze_auto_miner"

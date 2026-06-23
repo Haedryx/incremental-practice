@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="CurrencyData" format=3 uid="uid://dps7wwcsl0cmr"]
+
+[ext_resource type="Script" uid="uid://cxpx2lv7arnoq" path="res://globals/currency_data.gd" id="1_b5vl3"]
+
+[resource]
+script = ExtResource("1_b5vl3")
+skill_type = 3
+item_index = 40
+metadata/_custom_type_script = "uid://cxpx2lv7arnoq"
